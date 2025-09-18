@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS datos (
+    id SERIAL PRIMARY KEY,
+    titulo VARCHAR(1000),
+    contenido VARCHAR(1000)
+);
